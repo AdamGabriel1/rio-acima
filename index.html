@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rio acima: Adam Gabriel Garcia de Souza</title>
+<meta name="description" content="O portfólio de Adam Gabriel como uma viagem de barco à noite: cada casa na margem é um projeto, e o holofote é seu.">
+<meta name="theme-color" content="#090b0f">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/tema.css">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+  /* Aplica o tema salvo antes da primeira pintura; a chave é a mesma do portfólio e do blog. */
+  (function () { var t = null; try { t = localStorage.getItem('tema-preferido'); } catch (e) {} document.documentElement.setAttribute('data-theme', t || 'dark'); })();
+</script>
+</head>
+<body>
+<header class="site-header"><div class="container">
+  <a class="brand" href="./"><span class="logo" aria-hidden="true">R</span>Adam Gabriel — Rio</a>
+  <nav class="nav-links" aria-label="Meus sites"><a href="../minha-mesa/">Mesa</a><a href="../arvore-das-distros/">Distros</a><a href="../estratos-de-estudo/">Estudos</a><a href="../curriculo-terminal/">Currículo</a><a href="./" aria-current="page">Rio</a><a href="../raio-x/">Raio-X</a><a href="../sistema-solar/">Sistema</a><a href="https://adamgabriel1.github.io/portfolio/">Portfólio</a><button id="theme-toggle" class="icon-btn" type="button" aria-label="Ativar tema claro">☀</button></nav>
+</div></header>
+<div id="viagem">
+  <div class="cena" data-theme="dark">
+    <canvas id="tela" aria-hidden="true"></canvas>
+    <div id="capa">
+      <p id="trecho">Rio acima</p>
+      <nav aria-label="Trechos do rio"><ol id="trechos"></ol></nav>
+      <div class="opcoes"><button id="som" type="button" aria-pressed="false">Ligar o som</button><button id="lista" type="button">Ver em lista</button></div>
+    </div>
+    <main id="placa" aria-live="polite">
+      <h1 id="nome">Adam Gabriel Garcia de Souza</h1>
+      <p id="texto">Desenvolvedor full stack e técnico em Informática pelo IFAM Campus Maués, no Amazonas.</p>
+      <div id="bancada" hidden><button id="mao" type="button">Preparar à mão</button><button id="nix" type="button">Preparar com NixOS</button><output id="relogio"></output></div>
+      <p id="links"></p>
+    </main>
+    <div class="remos"><button id="antes" type="button">Voltar</button><button id="depois" type="button">Seguir</button></div>
+    <noscript><p class="semjs">Esta viagem precisa de JavaScript. <a href="https://adamgabriel1.github.io/portfolio/">Abra o portfólio clássico</a>.</p></noscript>
+  </div>
+</div>
+<dialog id="tudo" aria-labelledby="tudo-nome"><div class="topo"><h2 id="tudo-nome">Tudo em lista</h2><button id="fechar" class="btn btn-ghost" type="button">Fechar</button></div><div id="itens"></div></dialog>
+<script type="module" src="js/pagina.js"></script>
+<script type="module" src="js/tema.js"></script>
+</body>
+</html>
