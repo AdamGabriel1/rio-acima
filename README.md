@@ -34,3 +34,7 @@ A página usa Canvas 2D, sem WebGL, e, em computadores mais lentos, baixa a reso
 No tema claro, a viagem inteira é de dia. As casas são pintadas com cores comuns e a função `fria`, no `pintura.js`, leva todas para a paleta.
 
 Visual: `css/tokens.css`, `components.css` e `tema.css` são cópias do design system do [portfolio](https://github.com/AdamGabriel1/portfolio) usadas no blog. Só `css/styles.css` é deste site.
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
